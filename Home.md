@@ -24,3 +24,18 @@ Spring Endpoints
       [0, 3, 4, 0, 1]
    ]
 }`
+
+/TechnicalStatusByWeek
+[
+	{
+		"batchName":"1804  Apr16 -2",
+		"goodPercent":100,
+		"averagePercent":0,
+		"poorPercent":0,
+		"superstarPercent":0,
+		"nullPercent":0,
+		"categories": ["AWS","Hibernate"],
+		"week":"5"
+	},
+	...
+]

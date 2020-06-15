@@ -26,6 +26,7 @@ Spring Endpoints
 }`
 
 /TechnicalStatusByWeek
+
 [
 	{
 		"batchName":"1804  Apr16 -2",

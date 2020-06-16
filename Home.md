@@ -122,6 +122,16 @@ userStory2{
         "VerbalScore": 93
       }
     ]
+  },  
+  "Batch": {
+    "name": "1909 spot30 other",
+    "AssesmentScores": [
+      {
+        "ExamScore": 23,
+        "ProjectScore": 5,
+        "VerbalScore": 78
+      }
+    ]
   }
 }
 ```
@@ -131,6 +141,24 @@ userStory2{
 {
   "category": {
     "name": "java",
+    "batches": [
+      {
+        "name": "1901 jan 06 other",
+        "score": 83
+      }
+    ]
+  },
+  "category": {
+    "name": "javascript",
+    "batches": [
+      {
+        "name": "1901 jan 06 other",
+        "score": 83
+      }
+    ]
+  },
+  "category": {
+    "name": "etc",
     "batches": [
       {
         "name": "1901 jan 06 other",

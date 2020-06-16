@@ -51,12 +51,10 @@ There were:
 
 /AssessmentByCategory
 
-{
-"categories":
-[{"id":1,"name":"Java"},{"id":2,"name":"SQL"},{"id":3,"name":"JavaScript"},{"id":4,"name":"Servlet"},{"id":5,"name":"Hibernate"},{"id":6,"name":"AWS"},{"id":7,"name":"Testing"},{"id":8,"name":"REST"},{"id":9,"name":"Agile"},{"id":10,"name":"Spring"},{"id":11,"name":"Microservices"},{"id":12,"name":"JVM"},{"id":13,"name":"DevOps"},{"id":14,"name":"Performance Testing"}],
-"average":[80.570946,84.95729,79.520584,75.586075,77.35945,81.65,75.535,76.450005,79.51501,64.799995,74.21001,72.31334,74.375,74.96998]}
+{"categories":[{"id":1,"name":"Java"},{"id":2,"name":"SQL"},{"id":3,"name":"JavaScript"},{"id":4,"name":"Servlet"},{"id":5,"name":"Hibernate"},{"id":6,"name":"AWS"},{"id":7,"name":"Testing"},{"id":8,"name":"REST"},{"id":9,"name":"Agile"},{"id":10,"name":"Spring"},{"id":11,"name":"Microservices"},{"id":12,"name":"JVM"},{"id":13,"name":"DevOps"},{"id":14,"name":"Performance Testing"}],"average":[[78.00886,80.771904,81.78999],[85.072495,82.31,83.08],[78.604996,80.58,0.0],[74.255,76.03,75.77],[74.465,81.15,0.0],[81.65,0.0,0.0],[73.38,77.69,0.0],[72.52,80.38,0.0],[79.9,79.13,0.0],[70.16,59.44,0.0],[74.21,0.0,0.0],[72.44,72.06,0.0],[70.81,77.94,0.0],[73.47,76.47,0.0]]}
 
-Array of categories and array of the associated average assessment score across all batches.
+
+Array of categories and array of the associated average assessment scores across all batches. Assessment scores are returned by the type of assessment [Exam, Verbal, Presentation]. 
 ***
 
 /AssessScoresByCategoryAllBatches/{category}

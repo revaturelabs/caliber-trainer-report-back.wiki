@@ -66,6 +66,82 @@ Array of categories and array of the associated average assessment scores across
 {"batchId":"2ehKRAAY","batchName":"1909 Sep30 Other","assessments":[79.52,83.13,90.29,76.73,91.2,77.98,83.93,80.8,79.73],"weights":[100,100,75,125,100,100,100,100,100]}],"aType":"java"
 }
 
+
+/Trend for QC technical status for an individual category across batches.
+```json
+userStory2{
+  "Java": [
+    {
+      "Name": "batch1",
+      "technicalScore": 0 //poor
+    },
+    {
+      "Name": "batch2",
+      "technicalScore": 1 //average
+    },
+    {
+      "Name": "batch3",
+      "technicalScore": 2 //good
+    },
+    {
+      "Name": "batch4",
+      "technicalScore": 3 // superstar
+    }
+  ],
+  "JavaScript": [
+    {
+      "Name": "batch1",
+      "technicalScore": 0
+    },
+    {
+      "Name": "batch2",
+      "technicalScore": 1
+    },
+    {
+      "Name": "batch3",
+      "technicalScore": 2
+    },
+    {
+      "Name": "batch4",
+      "technicalScore": 3
+    }
+  ]
+}
+```
+
+/Assessment scores according to batch
+
+```json
+{
+  "Batch": {
+    "name": "1804 Aprl 16 -2",
+    "AssesmentScores": [
+      {
+        "ExamScore": 83,
+        "ProjectScore": 0,
+        "VerbalScore": 93
+      }
+    ]
+  }
+}
+```
+
+/Trend for assessment scores for one category across batches
+```json
+{
+  "category": {
+    "name": "java",
+    "batches": [
+      {
+        "name": "1901 jan 06 other",
+        "score": 83
+      }
+    ]
+  }
+}
+```
+
+
 This is an example of the JSON sent when grabbing the Java category.
 It grabs all of the assessments and their weights in that category over all the weeks of that particular batch.
 

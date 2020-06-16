@@ -48,7 +48,7 @@ There were:
 
 ***
 
-***
+
 /AssessmentByCategory
 
 {

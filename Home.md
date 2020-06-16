@@ -58,3 +58,16 @@ There were:
 
 Array of categories and array of the associated average assessment score across all batches.
 ***
+
+/AssessScoresByCategoryAllBatches/{category}
+
+{
+"batches":
+[{"batchId":"Ix2x2UAB","batchName":"1804  Apr16 -2","assessments":[76.1,81.35]},
+{"batchId":"2rUNwAAM","batchName":"1901 Jan06 Other","assessments":[78.15,67.53,80.12,80.45]},{"batchId":"2rgIVAAY","batchName":"1903 Mar04 Full Stack Java/JEE","assessments":[81.62,73.84,83.13]},{"batchId":"2ehKRAAY","batchName":"1909 Sep30 Other","assessments"
+[79.52,83.13,90.29,76.73,91.2,77.98,83.93,80.8,79.73]}],"
+aType":"java"
+}
+
+This is an example of the JSON sent when grabbing the Java category.
+It grabs all of the assessments in that category over all the weeks of that particular batch.

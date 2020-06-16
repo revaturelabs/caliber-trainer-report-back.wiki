@@ -4,7 +4,8 @@ Spring Endpoints
 
  /TechnicalStatusPerBatch
 
-`{
+```json
+{
    "batchId":[
       "Ix2x2UAB",
       "2ehKRAAY",
@@ -23,7 +24,8 @@ Spring Endpoints
       [4, 6, 1, 0, 0],
       [0, 3, 4, 0, 1]
    ]
-}`
+}
+```
 In regards to the technicalStatus array:
 Each number represents the total technical status rating for the given batch. 
 element 0 = poor
@@ -69,3 +71,5 @@ aType":"java"
 
 This is an example of the JSON sent when grabbing the Java category.
 It grabs all of the assessments in that category over all the weeks of that particular batch.
+
+/

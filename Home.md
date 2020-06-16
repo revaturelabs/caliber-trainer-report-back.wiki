@@ -72,4 +72,8 @@ aType":"java"
 This is an example of the JSON sent when grabbing the Java category.
 It grabs all of the assessments in that category over all the weeks of that particular batch.
 
-/
+***
+
+_/JSONController_
+_HTTP POST METHOD_
+Used to add new Trainer data in JSON format.

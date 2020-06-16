@@ -69,41 +69,70 @@ Array of categories and array of the associated average assessment scores across
 
 /Trend for QC technical status for an individual category across batches.
 ```json
-userStory2{
-  "Java": [
+{
+  "categories": [
     {
-      "Name": "batch1",
-      "technicalScore": 0 //poor
+      "category": "java",
+      "batches": [
+        {
+          "Name": "batch1",
+          "technicalScore": 0
+        },
+        {
+          "Name": "batch2",
+          "technicalScore": 1
+        },
+        {
+          "Name": "batch3",
+          "technicalScore": 2
+        },
+        {
+          "Name": "batch4",
+          "technicalScore": 3
+        }
+      ]
     },
     {
-      "Name": "batch2",
-      "technicalScore": 1 //average
+      "category": "SQL",
+      "batches": [
+        {
+          "Name": "batch1",
+          "technicalScore": 0
+        },
+        {
+          "Name": "batch2",
+          "technicalScore": 1
+        },
+        {
+          "Name": "batch3",
+          "technicalScore": 2
+        },
+        {
+          "Name": "batch4",
+          "technicalScore": 3
+        }
+      ]
     },
     {
-      "Name": "batch3",
-      "technicalScore": 2 //good
-    },
-    {
-      "Name": "batch4",
-      "technicalScore": 3 // superstar
-    }
-  ],
-  "JavaScript": [
-    {
-      "Name": "batch1",
-      "technicalScore": 0
-    },
-    {
-      "Name": "batch2",
-      "technicalScore": 1
-    },
-    {
-      "Name": "batch3",
-      "technicalScore": 2
-    },
-    {
-      "Name": "batch4",
-      "technicalScore": 3
+      "category": "JavaScript",
+      "batches": [
+        {
+          "Name": "batch1",
+          "technicalScore": 0
+        },
+        {
+          "Name": "batch2",
+          "technicalScore": 1
+        },
+        {
+          "Name": "batch3",
+          "technicalScore": 2
+        },
+        {
+          "Name": "batch4",
+          "technicalScore": 3
+        }
+      ]
     }
   ]
 }
@@ -112,8 +141,9 @@ userStory2{
 /Assessment scores according to batch
 
 ```json
-{
-  "Batch": {
+{  
+  "Batches": [
+    {
     "name": "1804 Aprl 16 -2",
     "AssesmentScores": [
       {
@@ -123,7 +153,7 @@ userStory2{
       }
     ]
   },  
-  "Batch": {
+  {
     "name": "1909 spot30 other",
     "AssesmentScores": [
       {
@@ -133,39 +163,46 @@ userStory2{
       }
     ]
   }
+ ]
 }
 ```
 
 /Trend for assessment scores for one category across batches
 ```json
 {
-  "category": {
-    "name": "java",
-    "batches": [
-      {
-        "name": "1901 jan 06 other",
-        "score": 83
-      }
-    ]
-  },
-  "category": {
-    "name": "javascript",
-    "batches": [
-      {
-        "name": "1901 jan 06 other",
-        "score": 83
-      }
-    ]
-  },
-  "category": {
-    "name": "etc",
-    "batches": [
-      {
-        "name": "1901 jan 06 other",
-        "score": 83
-      }
-    ]
-  }
+  "categories": [
+    {
+      "name": "java",
+      "batches": [
+        {
+          "name": "1901 jan 06 other",
+          "score": 83
+        },
+        {
+          "name": "1903 sept30 java",
+          "score": 84
+        }
+      ]
+    },
+    {
+      "name": "javascript",
+      "batches": [
+        {
+          "name": "1901 jan 06 other",
+          "score": 83
+        }
+      ]
+    },
+    {
+      "name": "etc",
+      "batches": [
+        {
+          "name": "1901 jan 06 other",
+          "score": 83
+        }
+      ]
+    }
+  ]
 }
 ```
 

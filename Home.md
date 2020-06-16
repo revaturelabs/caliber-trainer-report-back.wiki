@@ -75,5 +75,5 @@ It grabs all of the assessments in that category over all the weeks of that part
 ***
 
 _/JSONController_
-_HTTP POST METHOD_
-Used to add new Trainer data in JSON format.
+> _HTTP POST METHOD_
+> Used to add new Trainer data in JSON format.

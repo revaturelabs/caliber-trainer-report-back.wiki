@@ -180,29 +180,25 @@ An array of categories and an array of the associated average assessment scores 
 /Assessment scores according to batch
 
 ```json
-{  
+{
   "Batches": [
     {
-    "name": "1804 Aprl 16 -2",
-    "AssesmentScores": [
-      {
+      "name": "1804 Aprl 16 -2",
+      "AssesmentScores": {
         "ExamScore": 83,
         "ProjectScore": 0,
         "VerbalScore": 93
       }
-    ]
-  },  
-  {
-    "name": "1909 spot30 other",
-    "AssesmentScores": [
-      {
+    },
+    {
+      "name": "1909 spot30 other",
+      "AssesmentScores": {
         "ExamScore": 23,
         "ProjectScore": 5,
         "VerbalScore": 78
       }
-    ]
-  }
- ]
+    }
+  ]
 }
 ```
 

@@ -94,6 +94,49 @@ Using the first array of technical status's as the example [0, 1, 7, 0, 0]
    ]
 }
 ```
+Goal JSON object
+```json
+{
+  "categories": [
+    {
+      "id": 1,
+      "name": "Java",
+      "average": {
+        "exam": 78.00886,
+        "verbal": 80.771904,
+        "presentation": 81.78999
+      }
+    },
+    {
+      "id": 2,
+      "name": "SQL",
+      "average": {
+        "exam": 85.072495,
+        "verbal": 82.31,
+        "presentation": 83.08
+      }
+    },
+    {
+      "id": 3,
+      "name": "JavaScript",
+      "average": {
+        "exam": 78.604996,
+        "verbal": 80.58,
+        "presentation": 0
+      }
+    },
+    {
+      "id": 4,
+      "name": "Servlet",
+      "average": {
+        "exam": 74.255,
+        "verbal": 76.03,
+        "presentation": 75.77
+      }
+    }
+  ]
+}
+```
 
 An array of categories and an array of the associated average assessment scores across all batches. Assessment scores are returned by the type of assessment [Exam, Verbal, Presentation]. 
 ***

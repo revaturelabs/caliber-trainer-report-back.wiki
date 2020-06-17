@@ -26,22 +26,22 @@ Spring Endpoints
    ]
 }
 ```
-In regards to the technicalStatus array:
-Each number represents the total technical status rating for the given batch. 
-element 0 = poor
-element 1 = good
-element 2 = average
-element 3 = superstar
-element 4 = undefined...there was no rating
+In regards to the technicalStatus array:\
+Each number represents the total technical status rating for the given batch.\
+* element 0 = poor
+* element 1 = good
+* element 2 = average
+* element 3 = superstar
+* element 4 = undefined...there was no rating\
 
-using the first array of technical status's as an example
-[0, 1, 7, 0, 0]
-There were:
-0 poor ratings
-1 good rating
-7 average ratings
-0 superstar ratings
-0 undefined ratings
+Using the first array of technical status's as an example
+* [0, 1, 7, 0, 0]
+* There were:
+* 0 poor ratings
+* 1 good rating
+* 7 average ratings
+* 0 superstar ratings
+* 0 undefined ratings
 
 ***
 /TechnicalStatusByWeek

@@ -226,7 +226,7 @@ An array of categories and an array of the associated average assessment scores 
 {
   "Batches": [
     {
-      "batchId":"Ix2x2UAB"
+      "batchId":"Ix2x2UAB",
       "name": "1804 Aprl 16 -2",
       "AssesmentScores": {
         "ExamScore": 83,
@@ -237,7 +237,7 @@ An array of categories and an array of the associated average assessment scores 
       }
     },
     {
-      "batchId":"2ehKRAAY"
+      "batchId":"2ehKRAAY",
       "name": "1909 spot30 other",
       "AssesmentScores": {
         "ExamScore": 87,

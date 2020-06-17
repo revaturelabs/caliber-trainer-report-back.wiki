@@ -34,8 +34,7 @@ Each number represents the total technical status rating for the given batch.\
 * element 3 = superstar
 * element 4 = undefined...there was no rating\
 
-Using the first array of technical status's as an example
-* [0, 1, 7, 0, 0]
+Using the first array of technical status's as the example [0, 1, 7, 0, 0]
 * There were:
 * 0 poor ratings
 * 1 good rating

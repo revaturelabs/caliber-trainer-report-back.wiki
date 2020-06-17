@@ -87,10 +87,10 @@ Using the first array of technical status's as the example [0, 1, 7, 0, 0]
       }
    ],
    "average":[
-      [78.00886, 80.771904,81.78999],
-      [85.072495,82.31, 83.08],
-      [78.604996,80.58, 0.0],
-      [74.255, 76.03, 75.77 ]
+      [78.00886, 80.771904,81.78999, 77, 0],
+      [85.072495,82.31, 83.08, 0, 88],
+      [78.604996,80.58, 0.0, 88, 79],
+      [74.255, 76.03, 75.77 , 0, 0]
    ]
 }
 ```
@@ -226,19 +226,25 @@ An array of categories and an array of the associated average assessment scores 
 {
   "Batches": [
     {
+      "batchId":"Ix2x2UAB"
       "name": "1804 Aprl 16 -2",
       "AssesmentScores": {
         "ExamScore": 83,
-        "ProjectScore": 0,
         "VerbalScore": 93
+        "PresentationScore": 88
+        "ProjectScore": 0,
+        "OtherScore": 93
       }
     },
     {
+      "batchId":"2ehKRAAY"
       "name": "1909 spot30 other",
       "AssesmentScores": {
-        "ExamScore": 23,
-        "ProjectScore": 5,
-        "VerbalScore": 78
+        "ExamScore": 87,
+        "VerbalScore": 93
+        "PresentationScore": 88
+        "ProjectScore": 77,
+        "OtherScore": 0
       }
     }
   ]

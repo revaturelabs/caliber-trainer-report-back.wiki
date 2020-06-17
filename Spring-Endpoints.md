@@ -220,7 +220,7 @@ An array of categories and an array of the associated average assessment scores 
 }
 ```
 
-/Assessment scores according to batch
+/AssessmentByBatch
 
 ```json
 {
@@ -230,8 +230,8 @@ An array of categories and an array of the associated average assessment scores 
       "name": "1804 Aprl 16 -2",
       "AssesmentScores": {
         "ExamScore": 83,
-        "VerbalScore": 93
-        "PresentationScore": 88
+        "VerbalScore": 93,
+        "PresentationScore": 88,
         "ProjectScore": 0,
         "OtherScore": 93
       }
@@ -241,8 +241,8 @@ An array of categories and an array of the associated average assessment scores 
       "name": "1909 spot30 other",
       "AssesmentScores": {
         "ExamScore": 87,
-        "VerbalScore": 93
-        "PresentationScore": 88
+        "VerbalScore": 93,
+        "PresentationScore": 88,
         "ProjectScore": 77,
         "OtherScore": 0
       }

@@ -46,19 +46,32 @@ Using the first array of technical status's as the example [0, 1, 7, 0, 0]
 /TechnicalStatusByWeek
 ```json
 [
-   {
-      "batchName":"1804 Apr16 -2",
-      "goodPercent":100,
-      "averagePercent":0,
-      "poorPercent":0,
-      "superstarPercent":0,
-      "nullPercent":0,
-      "categories":[
-         "AWS",
-         "Hibernate"
-      ],
-      "week":"5"
-   },
+    {
+        "category": "Java",
+        "nullCount": 0,
+        "poorCount": 0,
+        "averageCount": 6,
+        "goodCount": 6,
+        "superstarCount": 0,
+        "nullAvg": 0.0,
+        "poorAvg": 0.0,
+        "averageAvg": 50.0,
+        "goodAvg": 50.0,
+        "superstarAvg": 0.0
+    },
+    {
+        "category": "SQL",
+        "nullCount": 0,
+        "poorCount": 1,
+        "averageCount": 0,
+        "goodCount": 3,
+        "superstarCount": 0,
+        "nullAvg": 0.0,
+        "poorAvg": 25.0,
+        "averageAvg": 0.0,
+        "goodAvg": 75.0,
+        "superstarAvg": 0.0
+    },
 ]
 ```
 

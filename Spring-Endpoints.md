@@ -74,9 +74,9 @@ Using the first array of technical status's as the example [0, 1, 7, 0, 0]
     },
 ]
 ```
+An array of Category-Weeks  with both the count and average of the technical scores given for that category(from any batch of the trainer). If a week had multiple categories, the technical status counts as a data point in each of those categories. The data is grouped by category regardless if one batch had that category in week 1 and another had the same category in week 2; The Category-Week is referred to by the “category” field, regardless of the week number.
 
 ***
-
 
 /AssessmentByCategory
 ```json

@@ -154,12 +154,56 @@ Goal JSON object
 An array of categories and an array of the associated average assessment scores across all batches. Assessment scores are returned by the type of assessment [Exam, Verbal, Presentation]. 
 ***
 
-/AssessScoresByCategoryAllBatches/{category}
+/AssessScoresByCategoryAllBatches
 
 {
-"batches":[{"batchId":"Ix2x2UAB","batchName":"1804  Apr16 -2","assessments":[76.1,81.35],"weights":[100,100]},{"batchId":"2rUNwAAM","batchName":"1901 Jan06 Other","assessments":[78.15,67.53,80.12,80.45],"weights":[100,100,100,100]},{"batchId":"2rgIVAAY","batchName":"1903 Mar04 Full Stack Java/JEE","assessments":[81.62,73.84,83.13],"weights":[100,100,100]},
-{"batchId":"2ehKRAAY","batchName":"1909 Sep30 Other","assessments":[79.52,83.13,90.29,76.73,91.2,77.98,83.93,80.8,79.73],"weights":[100,100,75,125,100,100,100,100,100]}],"aType":"java"
-}
+    "categories": [
+        {
+            "category": "Java",
+            "batchAssessments": [
+                {
+                    "batchName": "1804  Apr16 -2",
+                    "assessments": [
+                        76.1,
+                        81.35
+                    ]
+                },
+                {
+                    "batchName": "1901 Jan06 Other",
+                    "assessments": [
+                        78.15,
+                        67.53,
+                        80.12,
+                        80.45
+                    ]
+                },
+                {
+                    "batchName": "1903 Mar04 Full Stack Java/JEE",
+                    "assessments": [
+                        81.62,
+                        73.84,
+                        83.13
+                    ]
+                },
+                {
+                    "batchName": "1909 Sep30 Other",
+                    "assessments": [
+                        79.52,
+                        83.13,
+                        90.29,
+                        76.73,
+                        91.2,
+                        77.98,
+                        83.93,
+                        80.8,
+                        79.73
+                    ]
+                }
+            ]
+        },
+...continues for each category
+
+An array of categories, which contains an array of batches, which holds the assessment scores for that particular batch on that particular category. Sent as one array with all categories to allow the front end to grab the available categories from the JSON.
 
 
 /Trend for QC technical status for an individual category across batches.

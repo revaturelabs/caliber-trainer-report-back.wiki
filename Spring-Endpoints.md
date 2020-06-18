@@ -42,6 +42,36 @@ Using the first array of technical status's as the example [0, 1, 7, 0, 0]
 * 0 superstar ratings
 * 0 undefined ratings
 
+/Goal JSON object
+```json
+{
+  "Batches": [
+    {
+      "batchName": "1804  Apr16 -2",
+      "batchId": "Ix2x2UAB",
+      "technicalStatus": {
+        "Poor": 0,
+        "good": 1,
+        "Average": 7,
+        "Superstar": 0,
+        "Undifined": 0
+      }
+    },
+    {
+      "batchName": "1804  Apr16 -2",
+      "batchId": "Ix2x2UAB",
+      "technicalStatus": {
+        "Poor": 1,
+        "good": 6,
+        "Average": 6,
+        "Superstar": 0,
+        "Undifined": 0
+      }
+    }
+  ]
+}
+```
+
 ***
 /TechnicalStatusByWeek
 ```json

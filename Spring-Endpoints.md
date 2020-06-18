@@ -71,6 +71,78 @@ Using the first array of technical status's as the example [0, 1, 7, 0, 0]
   ]
 }
 ```
+***
+/Trend for QC technical status for an individual category across batches.
+```json
+{
+  "categories": [
+    {
+      "category": "java",
+      "batches": [
+        {
+          "Name": "batch1",
+          "technicalScore": 0
+        },
+        {
+          "Name": "batch2",
+          "technicalScore": 1
+        },
+        {
+          "Name": "batch3",
+          "technicalScore": 2
+        },
+        {
+          "Name": "batch4",
+          "technicalScore": 3
+        }
+      ]
+    },
+    {
+      "category": "SQL",
+      "batches": [
+        {
+          "Name": "batch1",
+          "technicalScore": 0
+        },
+        {
+          "Name": "batch2",
+          "technicalScore": 1
+        },
+        {
+          "Name": "batch3",
+          "technicalScore": 2
+        },
+        {
+          "Name": "batch4",
+          "technicalScore": 3
+        }
+      ]
+    },
+    {
+      "category": "JavaScript",
+      "batches": [
+        {
+          "Name": "batch1",
+          "technicalScore": 0
+        },
+        {
+          "Name": "batch2",
+          "technicalScore": 1
+        },
+        {
+          "Name": "batch3",
+          "technicalScore": 2
+        },
+        {
+          "Name": "batch4",
+          "technicalScore": 3
+        }
+      ]
+    }
+  ]
+}
+```
+
 
 ***
 /TechnicalStatusByWeek
@@ -106,6 +178,76 @@ Using the first array of technical status's as the example [0, 1, 7, 0, 0]
 ```
 An array of Category-Weeks  with both the count and average of the technical scores given for that category(from any batch of the trainer). If a week had multiple categories, the technical status counts as a data point in each of those categories. The data is grouped by category regardless if one batch had that category in week 1 and another had the same category in week 2; The Category-Week is referred to by the “category” field, regardless of the week number.
 
+/Goal JSON
+```json
+[
+  {
+    "category": "Java",
+    "averages": {
+      "null": 0,
+      "poor": 0,
+      "average": 50,
+      "good": 50,
+      "superstar": 0
+    },
+    "counts": {
+      "null": 0,
+      "poor": 0,
+      "average": 6,
+      "good": 6,
+      "superstar": 0
+    }
+  },
+  {
+    "category": "SQL",
+    "averages": {
+      "null": 0,
+      "poor": 25,
+      "average": 0,
+      "good": 75,
+      "superstar": 0
+    },
+    "counts": {
+      "null": 0,
+      "poor": 1,
+      "average": 0,
+      "good": 3,
+      "superstar": 0
+    }
+  }
+]
+```
+***
+/AssessmentByBatch
+
+```json
+{
+  "Batches": [
+    {
+      "batchId":"Ix2x2UAB",
+      "name": "1804 Aprl 16 -2",
+      "AssesmentScores": {
+        "ExamScore": 83,
+        "VerbalScore": 93,
+        "PresentationScore": 88,
+        "ProjectScore": 0,
+        "OtherScore": 93
+      }
+    },
+    {
+      "batchId":"2ehKRAAY",
+      "name": "1909 spot30 other",
+      "AssesmentScores": {
+        "ExamScore": 87,
+        "VerbalScore": 93,
+        "PresentationScore": 88,
+        "ProjectScore": 77,
+        "OtherScore": 0
+      }
+    }
+  ]
+}
+```
 ***
 
 /AssessmentByCategory
@@ -237,108 +379,6 @@ An array of categories and an array of the associated average assessment scores 
 
 An array of categories, which contains an array of batches, which holds the assessment scores for that particular batch on that particular category. Sent as one array with all categories to allow the front end to grab the available categories from the JSON.
 
-
-/Trend for QC technical status for an individual category across batches.
-```json
-{
-  "categories": [
-    {
-      "category": "java",
-      "batches": [
-        {
-          "Name": "batch1",
-          "technicalScore": 0
-        },
-        {
-          "Name": "batch2",
-          "technicalScore": 1
-        },
-        {
-          "Name": "batch3",
-          "technicalScore": 2
-        },
-        {
-          "Name": "batch4",
-          "technicalScore": 3
-        }
-      ]
-    },
-    {
-      "category": "SQL",
-      "batches": [
-        {
-          "Name": "batch1",
-          "technicalScore": 0
-        },
-        {
-          "Name": "batch2",
-          "technicalScore": 1
-        },
-        {
-          "Name": "batch3",
-          "technicalScore": 2
-        },
-        {
-          "Name": "batch4",
-          "technicalScore": 3
-        }
-      ]
-    },
-    {
-      "category": "JavaScript",
-      "batches": [
-        {
-          "Name": "batch1",
-          "technicalScore": 0
-        },
-        {
-          "Name": "batch2",
-          "technicalScore": 1
-        },
-        {
-          "Name": "batch3",
-          "technicalScore": 2
-        },
-        {
-          "Name": "batch4",
-          "technicalScore": 3
-        }
-      ]
-    }
-  ]
-}
-```
-
-/AssessmentByBatch
-
-```json
-{
-  "Batches": [
-    {
-      "batchId":"Ix2x2UAB",
-      "name": "1804 Aprl 16 -2",
-      "AssesmentScores": {
-        "ExamScore": 83,
-        "VerbalScore": 93,
-        "PresentationScore": 88,
-        "ProjectScore": 0,
-        "OtherScore": 93
-      }
-    },
-    {
-      "batchId":"2ehKRAAY",
-      "name": "1909 spot30 other",
-      "AssesmentScores": {
-        "ExamScore": 87,
-        "VerbalScore": 93,
-        "PresentationScore": 88,
-        "ProjectScore": 77,
-        "OtherScore": 0
-      }
-    }
-  ]
-}
-```
 
 /Trend for assessment scores for one category across batches
 ```json

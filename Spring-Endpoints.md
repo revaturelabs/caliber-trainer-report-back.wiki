@@ -183,7 +183,6 @@ For the assesment scores array it returns all the assesment scores for a batch a
 * element 3 = project
 * eleemtn 4 = other
 ***
-***
 /AssessmentByCategory
 Fith graph
 
@@ -275,44 +274,56 @@ An array of categories and an array of the associated average assessment scores 
 
 An array of categories, which contains an array of batches, which holds the assessment scores for that particular batch on that particular category. Sent as one array with all categories to allow the front end to grab the available categories from the JSON.
 
-
-/Trend for assessment scores for one category across batches
+***
+The trend for assessment scores for one category across batches
+/assessscoresbycategoryallbatches
+sixth graph
 ```json
 {
-  "categories": [
-    {
-      "name": "java",
-      "batches": [
+    "categories": [
         {
-          "name": "1901 jan 06 other",
-          "score": 83
+            "category": "Java",
+            "batchAssessments": [
+                {
+                    "batchName": "1804  Apr16 -2",
+                    "assessments": [
+                        76.1,
+                        81.35
+                    ]
+                },
+                {
+                    "batchName": "1901 Jan06 Other",
+                    "assessments": [
+                        78.15,
+                        67.53,
+                        80.12,
+                        80.45
+                    ]
+                }
+            ]
         },
         {
-          "name": "1903 sept30 java",
-          "score": 84
+            "category": "SQL",
+            "batchAssessments": [
+                {
+                    "batchName": "1804  Apr16 -2",
+                    "assessments": [
+                        85.83,
+                        82.31,
+                        83.08
+                    ]
+                },
+                {
+                    "batchName": "1901 Jan06 Other",
+                    "assessments": [
+                        82.45
+                    ]
+                }
+            ]
         }
-      ]
-    },
-    {
-      "name": "javascript",
-      "batches": [
-        {
-          "name": "1901 jan 06 other",
-          "score": 83
-        }
-      ]
-    },
-    {
-      "name": "etc",
-      "batches": [
-        {
-          "name": "1901 jan 06 other",
-          "score": 83
-        }
-      ]
-    }
-  ]
+    ]
 }
+```
 ```
 
 

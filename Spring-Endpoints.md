@@ -275,9 +275,13 @@ An array of categories and an array of the associated average assessment scores 
 An array of categories, which contains an array of batches, which holds the assessment scores for that particular batch on that particular category. Sent as one array with all categories to allow the front end to grab the available categories from the JSON.
 
 ***
+
 The trend for assessment scores for one category across batches
+
 /assessscoresbycategoryallbatches
+
 sixth graph
+
 ```json
 {
     "categories": [

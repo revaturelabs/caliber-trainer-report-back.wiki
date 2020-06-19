@@ -72,70 +72,39 @@ Using the first array of technical status's as the example [0, 1, 7, 0, 0]
 }
 ```
 ***
-/Trend for QC technical status for an individual category across batches.
+The trend for QC technical status for an individual category across batches.
+/BatchTechnicalStatusBySkillCategory
 ```json
 {
-  "categories": [
+  "batchByCategory": [
     {
-      "category": "java",
+      "categoryName": "Java",
       "batches": [
         {
-          "Name": "batch1",
-          "technicalScore": 0
+          "batchName": "1804  Apr16 -2",
+          "score": {
+            "good": 1,
+            "average": 0,
+            "poor": 0,
+            "superstar": 0,
+            "avgGood": 100,
+            "avgAverage": 0,
+            "avgPoor": 0,
+            "avgSuperstar": 0
+          }
         },
         {
-          "Name": "batch2",
-          "technicalScore": 1
-        },
-        {
-          "Name": "batch3",
-          "technicalScore": 2
-        },
-        {
-          "Name": "batch4",
-          "technicalScore": 3
-        }
-      ]
-    },
-    {
-      "category": "SQL",
-      "batches": [
-        {
-          "Name": "batch1",
-          "technicalScore": 0
-        },
-        {
-          "Name": "batch2",
-          "technicalScore": 1
-        },
-        {
-          "Name": "batch3",
-          "technicalScore": 2
-        },
-        {
-          "Name": "batch4",
-          "technicalScore": 3
-        }
-      ]
-    },
-    {
-      "category": "JavaScript",
-      "batches": [
-        {
-          "Name": "batch1",
-          "technicalScore": 0
-        },
-        {
-          "Name": "batch2",
-          "technicalScore": 1
-        },
-        {
-          "Name": "batch3",
-          "technicalScore": 2
-        },
-        {
-          "Name": "batch4",
-          "technicalScore": 3
+          "batchName": "1901 Jan06 Other",
+          "score": {
+            "good": 2,
+            "average": 1,
+            "poor": 0,
+            "superstar": 0,
+            "avgGood": 66.66666666666666,
+            "avgAverage": 33.33333333333333,
+            "avgPoor": 0,
+            "avgSuperstar": 0
+          }
         }
       ]
     }

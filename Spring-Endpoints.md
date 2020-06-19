@@ -147,45 +147,6 @@ The trend for QC technical status for an individual category across batches.
 ```
 An array of Category-Weeks  with both the count and average of the technical scores given for that category(from any batch of the trainer). If a week had multiple categories, the technical status counts as a data point in each of those categories. The data is grouped by category regardless if one batch had that category in week 1 and another had the same category in week 2; The Category-Week is referred to by the “category” field, regardless of the week number.
 
-/Goal JSON
-```json
-[
-  {
-    "category": "Java",
-    "averages": {
-      "null": 0,
-      "poor": 0,
-      "average": 50,
-      "good": 50,
-      "superstar": 0
-    },
-    "counts": {
-      "null": 0,
-      "poor": 0,
-      "average": 6,
-      "good": 6,
-      "superstar": 0
-    }
-  },
-  {
-    "category": "SQL",
-    "averages": {
-      "null": 0,
-      "poor": 25,
-      "average": 0,
-      "good": 75,
-      "superstar": 0
-    },
-    "counts": {
-      "null": 0,
-      "poor": 1,
-      "average": 0,
-      "good": 3,
-      "superstar": 0
-    }
-  }
-]
-```
 ***
 /AssessmentByBatch
 

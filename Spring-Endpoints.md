@@ -51,8 +51,8 @@ Using the first array of technical status's as the example [0, 1, 7, 0, 0]
       "batchId": "Ix2x2UAB",
       "technicalStatus": {
         "Poor": 0,
-        "good": 1,
-        "Average": 7,
+        "Average": 1,
+        "Good": 7,
         "Superstar": 0,
         "Undifined": 0
       }
@@ -62,8 +62,8 @@ Using the first array of technical status's as the example [0, 1, 7, 0, 0]
       "batchId": "Ix2x2UAB",
       "technicalStatus": {
         "Poor": 1,
-        "good": 6,
         "Average": 6,
+        "Good": 6,
         "Superstar": 0,
         "Undifined": 0
       }

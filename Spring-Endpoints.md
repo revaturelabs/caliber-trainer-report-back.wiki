@@ -149,109 +149,75 @@ An array of Category-Weeks  with both the count and average of the technical sco
 
 ***
 /AssessmentByBatch
-
+Fourth Graph
 ```json
-{
-  "Batches": [
-    {
-      "batchId":"Ix2x2UAB",
-      "name": "1804 Aprl 16 -2",
-      "AssesmentScores": {
-        "ExamScore": 83,
-        "VerbalScore": 93,
-        "PresentationScore": 88,
-        "ProjectScore": 0,
-        "OtherScore": 93
-      }
-    },
-    {
-      "batchId":"2ehKRAAY",
-      "name": "1909 spot30 other",
-      "AssesmentScores": {
-        "ExamScore": 87,
-        "VerbalScore": 93,
-        "PresentationScore": 88,
-        "ProjectScore": 77,
-        "OtherScore": 0
-      }
-    }
-  ]
-}
+[
+  {
+    "batchId": "Ix2x2UAB",
+    "batchName": "1804  Apr16 -2",
+    "assessmentScores": [
+      75.74875,
+      80.53154,
+      78.206665,
+      0,
+      0
+    ]
+  },
+  {
+    "batchId": "2rUNwAAM",
+    "batchName": "1901 Jan06 Other",
+    "assessmentScores": [
+      77.69572,
+      79.13,
+      80.45,
+      74.78,
+      0
+    ]
+  }
+]
 ```
+For the assesment scores array it returns all the assesment scores for a batch as a percentage over the batches life time
+* element 0 = exam
+* element 1 = verbal
+* elemetn 2 = presentation
+* element 3 = project
+* eleemtn 4 = other
 ***
-
+***
 /AssessmentByCategory
+Fith graph
+
 ```json
-{
-   "categories":[
-      {
-         "id":1,
-         "name":"Java"
-      },
-      {
-         "id":2,
-         "name":"SQL"
-      },
-      {
-         "id":3,
-         "name":"JavaScript"
-      },
-      {
-         "id":4,
-         "name":"Servlet"
-      }
-   ],
-   "average":[
-      [78.00886, 80.771904,81.78999, 77, 0],
-      [85.072495,82.31, 83.08, 0, 88],
-      [78.604996,80.58, 0.0, 88, 79],
-      [74.255, 76.03, 75.77 , 0, 0]
-   ]
-}
-```
-Goal JSON object
-```json
-{
-  "categories": [
+[
     {
-      "id": 1,
-      "name": "Java",
-      "average": {
-        "exam": 78.00886,
-        "verbal": 80.771904,
-        "presentation": 81.78999
-      }
+        "category": "Java",
+        "average": [
+            78.00886,
+            80.7719,
+            81.78999,
+            80.8,
+            91.2
+        ]
     },
     {
-      "id": 2,
-      "name": "SQL",
-      "average": {
-        "exam": 85.072495,
-        "verbal": 82.31,
-        "presentation": 83.08
-      }
-    },
-    {
-      "id": 3,
-      "name": "JavaScript",
-      "average": {
-        "exam": 78.604996,
-        "verbal": 80.58,
-        "presentation": 0
-      }
-    },
-    {
-      "id": 4,
-      "name": "Servlet",
-      "average": {
-        "exam": 74.255,
-        "verbal": 76.03,
-        "presentation": 75.77
-      }
+        "category": "SQL",
+        "average": [
+            85.0725,
+            82.31,
+            83.08,
+            0.0,
+            0.0
+        ]
     }
-  ]
-}
+]
 ```
+
+For the assesment scores array it returns all the assesment scores for a given category accross all batches
+* element 0 = exam
+* element 1 = verbal
+* elemetn 2 = presentation
+* element 3 = project
+* eleemtn 4 = other
 
 An array of categories and an array of the associated average assessment scores across all batches. Assessment scores are returned by the type of assessment [Exam, Verbal, Presentation]. 
 ***

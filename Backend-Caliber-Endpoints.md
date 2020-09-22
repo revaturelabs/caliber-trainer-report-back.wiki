@@ -14,7 +14,31 @@ These are the specific endpoints used to create get requests in the backend to a
 
 **Parameters** : batchId
 
-**Return**: JSON of QCnotes
+**Return**: JSON of qcNotes
+
+```json
+[
+    {
+        "noteId": 1,
+
+        "noteContent": "Mock Note 1",
+
+        "noteType": "Trainee",
+
+        "weekNumber": 1,
+
+        "batchId": "TR-1345",
+
+        "traineeId": "SF-4941",
+
+        "createdOn": null,
+
+        "lastUpdated": null
+
+    },
+,,,] 
+```
+
 
 
 ***
@@ -27,7 +51,17 @@ These are the specific endpoints used to create get requests in the backend to a
 **Parameters**: String batchID, week
 
 **Return**:  JSON categories based on the week of that batch
-
+```json
+[
+    {
+        "id": 1,
+        "batchId": "TR-1345",
+        "week": 1,
+        "categoryId": 1,
+        "skillCategory": "Java"
+    }
+]
+```
 
 ***
 
@@ -45,6 +79,27 @@ These are the specific endpoints used to create get requests in the backend to a
 **Parameters**: None
 
 **Return**: JSON of trainers
+'
+```json
+[
+    {
+        "firstName": "Mock 1223",
+        "lastName": "Associate 1223",
+        "email": "mock1223.employee906bb611-b2a8-4dce-b70f-94f5fd97da44@mock.com",
+        "trainingBatches": [
+            {
+                "role": "ROLE_LEAD_TRAINER",
+                "employee": {
+                    "email": "mock1223.employee906bb611-b2a8-4dce-b70f-94f5fd97da44@mock.com",
+                    "firstName": "Mock 1223",
+                    "lastName": "Associate 1223"
+                },
+                "deletedAt": null
+            }
+        ],
+        "tier": "ROLE_LEAD_TRAINER"
+    },
+```
 
 
 ***
@@ -62,6 +117,11 @@ These are the specific endpoints used to create get requests in the backend to a
 **Parameters**: String email
 
 **Return**: JSON of Batches
+```json
+[
+    "TR-1611"
+]
+```
 
 ***
 
@@ -74,6 +134,44 @@ These are the specific endpoints used to create get requests in the backend to a
 **Parameters**: String BatchId
 
 **Return**: JSON of Batch Information
+```json
+{
+    "id": 223,
+    "batchId": "TR-1345",
+    "name": "Mock Batch 223",
+    "startDate": "2018-05-07",
+    "endDate": "2018-07-16",
+    "skill": "PEGA",
+    "location": "New York",
+    "type": "Revature",
+    "goodGrade": 70,
+    "passingGrade": 80,
+    "employeeAssignments": [
+        {
+            "role": "ROLE_LEAD_TRAINER",
+            "employee": {
+                "email": "mock1223.employee906bb611-b2a8-4dce-b70f-94f5fd97da44@mock.com",
+                "firstName": "Mock 1223",
+                "lastName": "Associate 1223"
+            },
+            "deletedAt": null
+        }
+    ],
+    "associateAssignments": [
+        {
+            "trainingStatus": "Training",
+            "associate": {
+                "email": "mock5.associateaea29a7d-5e25-4efc-a773-9d45a9bac92a@mock.com",
+                "salesforceId": "SF-4934",
+                "firstName": "Mock 5",
+                "lastName": "Associate 5",
+                "flag": null
+            },
+],
+    "currentWeek": 11
+}
+
+```
 
 ***
 
@@ -84,12 +182,21 @@ These are the specific endpoints used to create get requests in the backend to a
 
 `/Category/category/{id}`
 
-### public String getQCNotesByBatchId(@PathVariable("id") int id)
-**Description**: get a JSON of  QCnotes based off of the batch ID
+### public String getCategoryById(@PathVariable("id") int id)
+**Description**: get a JSON of category based off of the category ID
 
 **Parameters**: int id
 
-**Return**: JSON of QcNotes
+**Return**: JSON of category
+```json
+{
+"categoryId":1,
+
+"skillCategory":"Java",
+
+"active":true
+}
+```
 
 
 ***
@@ -106,6 +213,30 @@ These are the specific endpoints used to create get requests in the backend to a
 **Parameters**: String BatchID, Week int
 
 **Return**: JSON of Assessments from the batch and the week
+```json
+[
+    {
+        "assessmentId": 1,
+        "rawScore": 100,
+        "assessmentTitle": "Mock Assessment 1-0",
+        "assessmentType": "Verbal",
+        "weekNumber": 1,
+        "batchId": "TR-1345",
+        "assessmentCategory": 5,
+        "assignmentDate": null
+    },
+    {
+        "assessmentId": 2,
+        "rawScore": 100,
+        "assessmentTitle": "Mock Assessment 1-1",
+        "assessmentType": "Project",
+        "weekNumber": 1,
+        "batchId": "TR-1345",
+        "assessmentCategory": 33,
+        "assignmentDate": null
+    }
+]
+```
 
 ***
 
@@ -119,18 +250,12 @@ These are the specific endpoints used to create get requests in the backend to a
 **Parameters**: int Assesment ID
 
 **Return**: JSON with average score
+```json
+
+45.46148307621479
+
+```
+
 
 ***
 
-
-## Rest Template Bean
-
-***
-
-### public RestTemplate restTemplate()
-
-**Description**: Creates a bean to spawn a rest template
-
-**Parameters**: None
-
-**Return**: RestTemplate bean
